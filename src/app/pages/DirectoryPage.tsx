@@ -150,7 +150,7 @@ export default function DirectoryPage() {
 
             {/* Right side: button */}
             <a
-              href="http://googleusercontent.com/maps.google.com/"
+              href="https://maps.app.goo.gl/ijEyc26A63Hp3uAT7"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 border-2 border-[#AA0924] text-[#AA0924] bg-transparent px-6 py-3 hover:bg-black hover:border-black hover:text-white transition-colors flex-shrink-0"

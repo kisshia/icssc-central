@@ -65,8 +65,8 @@ export const events: EventItem[] = [
   {
     id: 5,
     title: "CICS Sports Fest 2026",
-    date: "November 14, 2026",
-    sortDate: "2026-11-14",
+    date: "May 10, 2026",
+    sortDate: "2026-05-10",
     time: "1:00 PM - 6:00 PM",
     location: "UST Quadricentennial Pavilion",
     category: "Sports",

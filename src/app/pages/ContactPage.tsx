@@ -45,6 +45,13 @@ export default function ContactPage() {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
+    
+    // Validate required fields
+    if (!formData.inquiryCategory || !formData.message.trim()) {
+      alert('Please fill in all required fields (marked with *).');
+      return;
+    }
+    
     setIsPopupOpen(true);
     setFormData({
       category: '',
@@ -259,7 +266,7 @@ export default function ContactPage() {
                   </div>
 
                   <div className="relative">
-                    <label className="block text-[#000000] mb-[6px]" style={{ fontWeight: 600, fontSize: '14px', fontFamily: F }}>Inquiry Category</label>
+                    <label className="block text-[#000000] mb-[6px]" style={{ fontWeight: 600, fontSize: '14px', fontFamily: F }}>Inquiry Category <span className="text-[#AA0924]">*</span></label>
                     <div className="relative">
                       <button
                         type="button"
@@ -320,13 +327,14 @@ export default function ContactPage() {
 
                 {/* Message Field - Fills remaining space */}
                 <div className="flex-1 flex flex-col min-h-0 mt-5">
-                  <label className="block text-[#000000] mb-[6px]" style={{ fontWeight: 600, fontSize: '14px', fontFamily: F }}>Message</label>
+                  <label className="block text-[#000000] mb-[6px]" style={{ fontWeight: 600, fontSize: '14px', fontFamily: F }}>Message <span className="text-[#AA0924]">*</span></label>
                   <div className="w-full border border-[#E0E0E0] rounded-lg focus-within:border-[#AA0924] transition-colors flex-1 flex"
                     style={{ padding: '4px' }}>
                     <textarea
                       name="message"
                       value={formData.message}
                       onChange={handleInputChange}
+                      required
                       className="w-full h-full focus:outline-none resize-y bg-transparent"
                       placeholder="Message"
                       style={{ fontSize: '14px', paddingTop: '12px', paddingBottom: '12px', paddingLeft: '12px', paddingRight: '12px', color: '#1A1A1A', border: 'none' }}
